@@ -1,0 +1,8 @@
+{
+  "name": "Remix SIPRAS - Sistem Input \u0026 Pendataan Sarana Prasarana Sekolah",
+  "description": "Aplikasi pendataan sarana dan prasarana sekolah untuk operator sekolah dan kepala sekolah: input cepat, rekap otomatis, download Excel \u0026 Word siap audit BOS \u0026 DAK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
